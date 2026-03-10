@@ -1,0 +1,15 @@
+{
+  "envId": "cloud1-9glxfxp44fad9c36",
+  "functionRoot": "./cloudfunctions",
+  "functions": [
+    { "name": "fn-user", "handler": "index.main", "timeout": 10, "runtime": "Nodejs18.15", "installDependency": true },
+    { "name": "fn-apply", "handler": "index.main", "timeout": 10, "runtime": "Nodejs18.15", "installDependency": true },
+    { "name": "fn-pay", "handler": "index.main", "timeout": 10, "runtime": "Nodejs18.15", "installDependency": true },
+    { "name": "fn-audit", "handler": "index.main", "timeout": 10, "runtime": "Nodejs18.15", "installDependency": true },
+    { "name": "fn-admin", "handler": "index.main", "timeout": 10, "runtime": "Nodejs18.15", "installDependency": true },
+    { "name": "fn-exam", "handler": "index.main", "timeout": 10, "runtime": "Nodejs18.15", "installDependency": true },
+    { "name": "fn-stat", "handler": "index.main", "timeout": 10, "runtime": "Nodejs18.15", "installDependency": true },
+    { "name": "fn-invoice", "handler": "index.main", "timeout": 10, "runtime": "Nodejs18.15", "installDependency": true },
+    { "name": "fn-learn", "handler": "index.main", "timeout": 10, "runtime": "Nodejs18.15", "installDependency": true }
+  ]
+}

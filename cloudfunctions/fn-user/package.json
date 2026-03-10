@@ -1,0 +1,1 @@
+{ "name": "fn-user", "main": "index.js", "dependencies": { "wx-server-sdk": "~2.6.3" } }

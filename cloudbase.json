@@ -1,0 +1,15 @@
+{
+  "envId": "cloud1-9glxfxp44fad9c36",
+  "version": "1.0",
+  "functionRoot": "./cloudfunctions",
+  "functions": [
+    { "name": "fn-user", "timeout": 10 },
+    { "name": "fn-apply", "timeout": 10 },
+    { "name": "fn-pay", "timeout": 10 },
+    { "name": "fn-audit", "timeout": 10 },
+    { "name": "fn-admin", "timeout": 10 },
+    { "name": "fn-exam", "timeout": 10 },
+    { "name": "fn-stat", "timeout": 10 },
+    { "name": "fn-invoice", "timeout": 10 }
+  ]
+}
